@@ -34,7 +34,7 @@ Parser spec for `chat_text`: strip markdown; accept SAN with or without `+`/`#`,
 
 | Model | In $/M | Out $/M | Context | Supported reasoning | Default | Mandatory |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek/deepseek-v4.1-flash-1017` | 0.15 | 0.60 | 1.05M | max, high, low, none | high | no |
+| `deepseek/deepseek-v4.1-flash-1214` | 0.15 | 0.60 | 1.05M | re-read from the live catalog | high | no |
 | `anthropic/claude-haiku-5.5` | 0.10 | 0.50 | 1M | max, xhigh, high, medium, low, none | medium | no |
 | `openai/gpt-6-luna` | 0.10 | 0.50 | 1.05M | max, xhigh, high, medium, low, none | medium | no |
 | `xiaomi/mimo-v2.6-flash` | 0.14 | 0.28 | 1.05M | (not exposed) | on | no |
@@ -42,6 +42,11 @@ Parser spec for `chat_text`: strip markdown; accept SAN with or without `+`/`#`,
 | `meta/muse-spark-1.3-contributor` | 0.10 | 0.20 | 1.05M | max, xhigh, high, medium, low, minimal | medium | yes |
 
 Read settings from the live catalog (`model.reasoning`), do not assume.
+
+The DeepSeek arm was locked on `deepseek/deepseek-v4.1-flash-1017` and every recorded benchmark run
+used that snapshot. On 2026-12-25 the arm moved to `deepseek/deepseek-v4.1-flash-1214`, which
+superseded it; the $0.15/$0.60 shown is DeepSeek's own endpoint rate, and other providers serve the
+snapshot from $0.02/$0.10. A comparison that mixes runs has to say which snapshot each side ran.
 
 ## 3. Protocol (from M0 failures)
 

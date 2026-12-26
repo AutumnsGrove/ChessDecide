@@ -30,7 +30,7 @@ DECISION_MODELS = [
 ]
 TEXT_MODEL = "mistralai/mistral-nemo"
 TEXT_MODELS = [
-    "deepseek/deepseek-v4.1-flash-1017",
+    "deepseek/deepseek-v4.1-flash-1214",
     "anthropic/claude-haiku-5.5",
     "openai/gpt-6-luna",
     "xiaomi/mimo-v2.6-flash",
