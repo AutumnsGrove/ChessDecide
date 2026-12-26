@@ -44,7 +44,7 @@ Parser spec for `chat_text`: strip markdown; accept SAN with or without `+`/`#`,
 Read settings from the live catalog (`model.reasoning`), do not assume.
 
 The DeepSeek arm was locked on `deepseek/deepseek-v4.1-flash-1017` and every recorded benchmark run
-used that snapshot. On 2026-12-25 the arm moved to `deepseek/deepseek-v4.1-flash-1214`, which
+used that snapshot. On 2026-12-26 the arm moved to `deepseek/deepseek-v4.1-flash-1214`, which
 superseded it; the $0.15/$0.60 shown is DeepSeek's own endpoint rate, and other providers serve the
 snapshot from $0.02/$0.10. A comparison that mixes runs has to say which snapshot each side ran.
 
