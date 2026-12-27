@@ -207,7 +207,8 @@ primary decision-vs-text comparison about the interface rather than about test-t
 ## 6. Locked protocol changes
 
 1. **Text models (standard set):**
-   `deepseek/deepseek-v4.1-flash-1017`, `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna`,
+   `deepseek/deepseek-v4.1-flash-1214` (the 1017 snapshot until 2026-12-26; the recorded runs used
+   1017), `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna`,
    `xiaomi/mimo-v2.6-flash`, `z-ai/glm-5.3-flash`, `meta/muse-spark-1.3-contributor`.
 2. **Reasoning is a recorded dimension.** Primary text arm: lowest supported effort. Secondary:
    default effort. Per-model settings read from the live catalog.
